@@ -24,7 +24,7 @@
     "npm": "11.21.3"
   },
   "dependencies": {
-    "@pulumi/github": "=6.15.1",
+    "@pulumi/github": "=6.15.2",
     "@pulumi/pulumi": "=3.281.0",
     "runtypes": "^6.5.1",
     "yaml": "^2.1.1"
